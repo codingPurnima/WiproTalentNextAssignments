@@ -1,0 +1,6 @@
+Pen 20
+Book 100
+Pencil 10
+Bag 500
+Scale 30
+Eraser 10
